@@ -29,7 +29,7 @@
 	],
 	"dependencies": {
 		"@sindresorhus/tsconfig": "^9.0.0",
-		"eslint-config-xo-react": "^0.32.0"
+		"eslint-config-xo-react": "^0.34.0"
 	},
 	"devDependencies": {
 		"typescript": "^6.0.3",
