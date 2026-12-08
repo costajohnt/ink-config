@@ -32,11 +32,11 @@
 		"eslint-config-xo-react": "^0.32.0"
 	},
 	"devDependencies": {
-		"typescript": "^5.9.3",
+		"typescript": "^6.0.3",
 		"xo": "^5.0.1"
 	},
 	"peerDependencies": {
-		"typescript": ">=5.9",
+		"typescript": ">=6.0",
 		"xo": ">=5"
 	}
 }

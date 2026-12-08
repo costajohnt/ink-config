@@ -48,7 +48,7 @@ jobs:
     uses: costajohnt/ink-config/.github/workflows/ci.yml@v1
 ```
 
-Lints on Node 22 and tests against ink 6, 7, and 8, each on Node 22 and 24. The libraries support Node.js 22 and later and TypeScript 5.9 and later. A library needs `build`, `typecheck`, `lint`, and `test` scripts.
+Lints on Node 22 and tests against ink 6, 7, and 8, each on Node 22 and 24. The libraries support Node.js 22 and later and TypeScript 6.0 and later. A library needs `build`, `typecheck`, `lint`, and `test` scripts.
 
 ### release-please
 
